@@ -1,0 +1,6 @@
+{
+    "board": "arduino:avr:uno",
+    "programmer": "arduinoisp",
+    "port": "/dev/tty.usbmodem1101",
+    "sketch": "arduino-buttonpresser.ino"
+}
